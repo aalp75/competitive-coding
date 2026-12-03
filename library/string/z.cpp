@@ -49,12 +49,14 @@ vector<int> zAlgo(string& s) {
 }
 
 int main () {
-    string s = "ABCABABC";
+    string s = "AAABAAA";
     vector<int> z = zAlgo(s);
     cout << "Initial string is " << s << '\n';
-    cout << "Z array is: [ ";
-    for (auto e : z) {
-        cout << e << " ";
+    cout << "Z array is: [";
+    int n = z.size();
+    for (int i = 0; i < n; i++) {
+        cout << z[i];
+        if (i != n - 1) cout << ", ";
     }
     cout << "]\n";
 }
